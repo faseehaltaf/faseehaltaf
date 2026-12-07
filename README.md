@@ -1,91 +1,150 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="FASEEH — student, web dev, designer" width="100%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/faseehaltaf">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Probably+debugging+something.;Definitely+judging+your+UI.;CS+student+%40+SZABIST+Karachi.;Ships+websites.+Breaks+them.+Fixes+them." alt="typing intro" />
-  </a>
-</p>
+<!-- ======================================================================= -->
+<!-- FASEEH.EXE // SYSTEM BOOT & ASCII PORTRAIT                               -->
+<!-- ======================================================================= -->
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=faseehaltaf&color=a855f7&style=flat-square&label=VISITORS+WHO+JUDGED+BACK" alt="profile views" />
-  <a href="https://fstraders.online"><img src="https://img.shields.io/badge/LIVE-fstraders.online-0b0b10?style=flat-square&labelColor=a855f7" alt="fstraders.online" /></a>
-  <a href="https://telconnect.us"><img src="https://img.shields.io/badge/LIVE-telconnect.us-0b0b10?style=flat-square&labelColor=3b82f6" alt="telconnect.us" /></a>
-</p>
+<img src="./assets/hero.svg" alt="FASEEH.EXE — Design × Code Laboratory. ASCII self-portrait." width="100%" />
 
-<br/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
-<h3 align="left"><code>01 — whoami</code></h3>
+<!-- ======================================================================= -->
+<!-- SEC.01 // DIGITAL IDENTITY                                               -->
+<!-- ======================================================================= -->
 
-<p align="center">
-  <img src="./assets/terminal.svg" alt="terminal: whoami, stack, status, opinion" width="720" />
-</p>
+<img src="./assets/identity.svg" alt="THE GUY BEHIND THE GRADIENTS. — Faseeh, student developer and graphic designer at SZABIST Karachi" width="100%" />
 
-> I'm a CS student who got into code through design — so I build things that work **and** don't look like a 2009 control panel.
-> Still learning. Already opinionated.
+<img src="./assets/divider.svg" alt="" width="100%" />
 
-<br/>
+<!-- ======================================================================= -->
+<!-- SEC.02 // EXHIBITION ARCHIVE                                             -->
+<!-- ======================================================================= -->
 
-<h3 align="left"><code>02 — arsenal</code></h3>
+<p align="left"><code>SEC.02 // EXHIBITION ARCHIVE</code></p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-0b0b10?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0b0b10?style=for-the-badge&logo=css&logoColor=38BDF8" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-0b0b10?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-0b0b10?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Three.js-0b0b10?style=for-the-badge&logo=threedotjs&logoColor=A855F7" alt="Three.js" />
-  <br/>
-  <img src="https://img.shields.io/badge/Python-0b0b10?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-0b0b10?style=for-the-badge&logo=openjdk&logoColor=F0ABFC" alt="Java" />
-  <img src="https://img.shields.io/badge/Git-0b0b10?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/Shopify-0b0b10?style=for-the-badge&logo=shopify&logoColor=7AB55C" alt="Shopify" />
-  <img src="https://img.shields.io/badge/WordPress-0b0b10?style=for-the-badge&logo=wordpress&logoColor=38BDF8" alt="WordPress" />
-</p>
+## THINGS I'VE ACTUALLY SHIPPED.
 
-<br/>
+<sub><em>No to-do apps. No tutorial clones. Three real builds — a full CMS, a 3D storefront and a WebGL playground.</em></sub>
 
-<h3 align="left"><code>03 — selected work</code></h3>
+<br /><br />
 
-<p align="center">
-  <img src="./assets/card-2tech.svg" alt="2TechOnline — website + admin CMS" width="49%" />
-  <img src="./assets/card-veridise.svg" alt="Veridise Jewells — 3D jewellery storefront" width="49%" />
-</p>
-<p align="center">
-  <img src="./assets/card-nova.svg" alt="Nova Studio — cinematic WebGL website" width="49%" />
-</p>
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <img src="./assets/projects/01-2techonline.png" alt="01 — 2TechOnline website and admin CMS preview" width="100%" />
+      <br /><br />
+      <code>01 // FLAGSHIP · FULL-STACK CMS</code>
+      <h3>2TECHONLINE — WEBSITE + ADMIN CMS</h3>
+      <p>
+        A corporate website where <strong>every page is editable from a custom admin dashboard</strong> — role-based logins, a page builder, form builder, media library, leads &amp; meetings inbox, SEO settings, analytics and backup/restore. Animated 3D hero on the public side.
+      </p>
+      <p>
+        <code>React</code> · <code>TypeScript</code> · <code>Tailwind</code> · <code>Node.js</code> · <code>Express</code> · <code>MongoDB</code> · <code>JWT</code>
+      </p>
+      <p><sub><code>🔒 PRIVATE REPO · WALKTHROUGH ON REQUEST</code></sub></p>
+    </td>
+  </tr>
+</table>
 
-<p align="center"><sub>Source lives in private repos. Ask nicely and I'll walk you through it.</sub></p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/projects/02-veridise.png" alt="02 — Veridise Jewells 3D storefront preview" width="100%" />
+      <br /><br />
+      <code>02 // 3D E-COMMERCE</code>
+      <h3>VERIDISE JEWELLS</h3>
+      <p>
+        A luxury jewellery storefront with a <strong>real-time 3D hero</strong>, product pages, cart, wishlist, live search, size guide and engraving options.
+      </p>
+      <p><code>React</code> · <code>Three.js</code> · <code>R3F</code> · <code>GSAP</code></p>
+      <p><sub><code>🔒 PRIVATE REPO</code></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/projects/03-nova.png" alt="03 — Nova Studio WebGL website preview" width="100%" />
+      <br /><br />
+      <code>03 // CREATIVE WEB · WEBGL</code>
+      <h3>NOVA STUDIO</h3>
+      <p>
+        A cinematic agency site with a <strong>WebGL particle field</strong>, bloom post-processing, smooth scroll and split-text reveals.
+      </p>
+      <p><code>React</code> · <code>TypeScript</code> · <code>Three.js</code> · <code>GSAP</code></p>
+      <p><sub><code>🔒 PRIVATE REPO</code></sub></p>
+    </td>
+  </tr>
+</table>
 
-<br/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
-<h3 align="left"><code>04 — now building</code></h3>
+<!-- ======================================================================= -->
+<!-- SEC.03 // EQUIPMENT INVENTORY                                            -->
+<!-- ======================================================================= -->
 
-<p align="center">
-  <img src="./assets/now.svg" alt="Now building: getting better at React and Three.js" width="720" />
-</p>
+<img src="./assets/weapons.svg" alt="MY CREATIVE WEAPONS — HTML5, CSS3, JavaScript, React, Three.js, Python, Java, Graphic Design, Shopify, WordPress, Git" width="100%" />
 
-<br/>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
-<h3 align="left"><code>05 — receipts</code></h3>
+<!-- ======================================================================= -->
+<!-- SEC.04 // OUT IN THE WILD                                                -->
+<!-- ======================================================================= -->
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=faseehaltaf&show_icons=true&hide_border=true&bg_color=0b0b10&title_color=a855f7&icon_color=38bdf8&text_color=d4d4d8&ring_color=a855f7&rank_icon=github&custom_title=the%20numbers%20(still%20growing)" alt="GitHub stats" height="170" />
-  <img src="https://streak-stats.demolab.com?user=faseehaltaf&hide_border=true&background=0B0B10&ring=A855F7&fire=38BDF8&currStreakLabel=A855F7&sideLabels=D4D4D8&currStreakNum=F4F4F5&sideNums=F4F4F5&dates=71717A&stroke=27272A" alt="GitHub streak" height="170" />
-</p>
+<p align="left"><code>SEC.04 // OUT IN THE WILD</code></p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=faseehaltaf&theme=tokyonight" alt="contribution graph" width="100%" />
-</p>
+## LIVE ON THE INTERNET.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <code>LIVE // E-COMMERCE</code>
+      <h3><a href="https://fstraders.online">FSTRADERS.ONLINE ↗</a></h3>
+      <p>F.S Traders — an online store for original beauty &amp; personal-care products across Pakistan.</p>
+      <p><code>Shopify</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <code>LIVE // CLIENT PROJECT</code>
+      <h3><a href="https://telconnect.us">TELCONNECT.US ↗</a></h3>
+      <p>Telconnect Corporation — website for a digital agency doing web development, graphic design and logo design.</p>
+      <p><code>Client work</code></p>
+    </td>
+  </tr>
+</table>
+
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+<!-- ======================================================================= -->
+<!-- SEC.05 // LIVE TELEMETRY                                                 -->
+<!-- ======================================================================= -->
+
+<p align="left"><code>SEC.05 // LIVE TELEMETRY &amp; ACTIVITY MATRIX</code></p>
+
+## SYSTEM TELEMETRY.
+
+<sub><em>Real numbers. Still small. Growing every week.</em></sub>
+
+<br /><br />
+
+<img src="https://img.shields.io/github/followers/faseehaltaf?style=for-the-badge&label=FOLLOWERS&labelColor=0a0c12&color=22d3ee" alt="followers" />
+<img src="https://komarev.com/ghpvc/?username=faseehaltaf&style=for-the-badge&label=PROFILE%20VISITS&color=a855f7" alt="profile visits" />
+<img src="https://img.shields.io/badge/STATUS-SHIPPING-0a0c12?style=for-the-badge&labelColor=0a0c12&color=22c55e" alt="status: shipping" />
+
+<br /><br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=faseehaltaf&theme=tokyonight" alt="contribution graph" width="100%" />
+
+<br /><br />
+
+<img src="https://github-stats-extended.vercel.app/api?username=faseehaltaf&show_icons=true&hide_border=true&bg_color=0a0c12&title_color=22d3ee&icon_color=a855f7&text_color=e5e7eb&ring_color=a855f7&rank_icon=github&custom_title=SYS.STATS" alt="GitHub stats" height="165" />
+<img src="https://streak-stats.demolab.com?user=faseehaltaf&hide_border=true&background=0A0C12&ring=A855F7&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=E5E7EB&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=7C8597&stroke=1B2030" alt="GitHub streak" height="165" />
+
+<br /><br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/snake-light.svg" />
-  <img alt="a purple snake eating my contribution graph" src="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/snake-dark.svg" width="100%" />
+  <img alt="" src="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/snake-dark.svg" width="100%" />
 </picture>
 
-<br/>
+<br />
 
-<p align="center">
-  <img src="./assets/footer.svg" alt="it works on my machine. that's a feature." width="100%" />
-</p>
+<img src="./assets/footer.svg" alt="IT WORKS ON MY MACHINE. — FASEEH.EXE" width="100%" />
+
+</div>
