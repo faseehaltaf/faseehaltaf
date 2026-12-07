@@ -1,47 +1,91 @@
-<h1 align="center">Hi, I'm Faseeh 👋</h1>
 <p align="center">
-  Student at <b>SZABIST Karachi</b> 🇵🇰 — learning web development by building real projects.
+  <img src="./assets/banner.svg" alt="FASEEH — student, web dev, designer" width="100%" />
 </p>
 
----
+<p align="center">
+  <a href="https://github.com/faseehaltaf">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Probably+debugging+something.;Definitely+judging+your+UI.;CS+student+%40+SZABIST+Karachi.;Ships+websites.+Breaks+them.+Fixes+them." alt="typing intro" />
+  </a>
+</p>
 
-### 🧑‍🎓 About me
-- 📚 Currently a student at **SZABIST Karachi**
-- 🌐 Learning to build websites with **HTML, CSS, JavaScript and React**
-- 🐍 Practising **Python** and Java for university work
-- 🎨 Do **graphic design** and have worked with **Shopify & WordPress** stores
-- 🌱 Still learning every day — this GitHub tracks my progress
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=faseehaltaf&color=a855f7&style=flat-square&label=VISITORS+WHO+JUDGED+BACK" alt="profile views" />
+  <a href="https://fstraders.online"><img src="https://img.shields.io/badge/LIVE-fstraders.online-0b0b10?style=flat-square&labelColor=a855f7" alt="fstraders.online" /></a>
+  <a href="https://telconnect.us"><img src="https://img.shields.io/badge/LIVE-telconnect.us-0b0b10?style=flat-square&labelColor=3b82f6" alt="telconnect.us" /></a>
+</p>
 
-### 🛠️ Tools I use
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+<br/>
 
-### 🚀 Projects I've worked on
-> The code is kept private — happy to show it on request.
+<h3 align="left"><code>01 — whoami</code></h3>
 
-| Project | What it is |
-|---|---|
-| **2techonline-website-cms** | A company website with an admin panel to manage its content |
-| **veridise-jewels-3d-store** | A jewellery store website with a 3D product display |
-| **nova-studio-3d-website** | An animated website with a 3D particle background |
+<p align="center">
+  <img src="./assets/terminal.svg" alt="terminal: whoami, stack, status, opinion" width="720" />
+</p>
 
-### 🌍 Live websites
-- **[fstraders.online](https://fstraders.online)** — F.S Traders, beauty & personal-care online store (Shopify)
-- **[telconnect.us](https://telconnect.us)** — Telconnect Corporation, a digital agency website (client project)
+> I'm a CS student who got into code through design — so I build things that work **and** don't look like a 2009 control panel.
+> Still learning. Already opinionated.
 
-### 🐍 My contributions
+<br/>
+
+<h3 align="left"><code>02 — arsenal</code></h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-0b0b10?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0b0b10?style=for-the-badge&logo=css&logoColor=38BDF8" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-0b0b10?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-0b0b10?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Three.js-0b0b10?style=for-the-badge&logo=threedotjs&logoColor=A855F7" alt="Three.js" />
+  <br/>
+  <img src="https://img.shields.io/badge/Python-0b0b10?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-0b0b10?style=for-the-badge&logo=openjdk&logoColor=F0ABFC" alt="Java" />
+  <img src="https://img.shields.io/badge/Git-0b0b10?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Shopify-0b0b10?style=for-the-badge&logo=shopify&logoColor=7AB55C" alt="Shopify" />
+  <img src="https://img.shields.io/badge/WordPress-0b0b10?style=for-the-badge&logo=wordpress&logoColor=38BDF8" alt="WordPress" />
+</p>
+
+<br/>
+
+<h3 align="left"><code>03 — selected work</code></h3>
+
+<p align="center">
+  <img src="./assets/card-2tech.svg" alt="2TechOnline — website + admin CMS" width="49%" />
+  <img src="./assets/card-veridise.svg" alt="Veridise Jewells — 3D jewellery storefront" width="49%" />
+</p>
+<p align="center">
+  <img src="./assets/card-nova.svg" alt="Nova Studio — cinematic WebGL website" width="49%" />
+</p>
+
+<p align="center"><sub>Source lives in private repos. Ask nicely and I'll walk you through it.</sub></p>
+
+<br/>
+
+<h3 align="left"><code>04 — now building</code></h3>
+
+<p align="center">
+  <img src="./assets/now.svg" alt="Now building: getting better at React and Three.js" width="720" />
+</p>
+
+<br/>
+
+<h3 align="left"><code>05 — receipts</code></h3>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=faseehaltaf&show_icons=true&hide_border=true&bg_color=0b0b10&title_color=a855f7&icon_color=38bdf8&text_color=d4d4d8&ring_color=a855f7&rank_icon=github&custom_title=the%20numbers%20(still%20growing)" alt="GitHub stats" height="170" />
+  <img src="https://streak-stats.demolab.com?user=faseehaltaf&hide_border=true&background=0B0B10&ring=A855F7&fire=38BDF8&currStreakLabel=A855F7&sideLabels=D4D4D8&currStreakNum=F4F4F5&sideNums=F4F4F5&dates=71717A&stroke=27272A" alt="GitHub streak" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=faseehaltaf&theme=tokyonight" alt="contribution graph" width="100%" />
+</p>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/snake-light.svg" />
+  <img alt="a purple snake eating my contribution graph" src="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/snake-dark.svg" width="100%" />
 </picture>
 
-### 📫 Connect
-Open to internships and small freelance projects.
+<br/>
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="it works on my machine. that's a feature." width="100%" />
+</p>
