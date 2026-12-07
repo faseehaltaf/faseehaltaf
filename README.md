@@ -36,5 +36,12 @@
 - **[fstraders.online](https://fstraders.online)** — F.S Traders, beauty & personal-care online store (Shopify)
 - **[telconnect.us](https://telconnect.us)** — Telconnect Corporation, a digital agency website (client project)
 
+### 🐍 My contributions
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/faseehaltaf/faseehaltaf/output/github-snake-dark.svg" />
+</picture>
+
 ### 📫 Connect
 Open to internships and small freelance projects.
